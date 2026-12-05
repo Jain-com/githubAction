@@ -1,8 +1,13 @@
 name: Hello
 on: workflow_dispatch
 jobs:
-  hello :
+  build :
     runs-on: ubuntu-latest
     steps:
-      - name: Hello Step
-        run: echo "Welcome to GHA"
+      - name: build Step
+        run: echo "A Demo build"
+  test:      
+    runs-on: ubuntu-latest
+    steps:
+      - name: test
+        run: echo "A demo build
